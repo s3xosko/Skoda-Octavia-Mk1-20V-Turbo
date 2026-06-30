@@ -2,7 +2,7 @@ When you hit the throttle the pressure and airflow rises. When you suddenly rele
 	Turbo flutter - stututututu - increased pressure, decreased flow -> blades are cutting through the air, the air is getting out from turbo in a very small and fast chunks 
 comes in. It can sound cool but in reality is bad, because it creates an excessive pressure on the turbo.
 
-You can release the pressure somewhere else, to do this, you have three options:
+You can release the pressure somewhere else, to do this, you have three possible diverter valve options:
 	- blow-off valve
 		-> release everything into the atmosphere 
 		-> does not work well with MAF, because it expects the air to be coming back and when you vent it into the atmosphere, the engine will run rich (more fuel less air than needed - stalling, stumbling,...)

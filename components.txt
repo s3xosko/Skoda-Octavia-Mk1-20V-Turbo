@@ -1,3 +1,5 @@
+1. ENGINE
+
 CRANKSHAFT - klukovy hriadel
 A crankshaft converts the linear (up-and-down) motion of pistons into rotational motion, powering the vehicle's wheels. Located in the engine block and supported by bearings, it uses offset crank pins to turn explosive combustion forces into torque, with a flywheel smoothing out power delivery.
 
@@ -16,4 +18,15 @@ Béžová nádobka s ružovou kvapalinou - chladiaca kvapalina.
     - pri volnobehu casto pocut cvakanie a klikanie, to je OK 
 Vzadu vlavo senzor napojeny na hlinikove trubky = spinac klimatizacie. Sleduje tlak chladiva v klimatizacnom okruhu. 
 To uplne vpredu pod listou hlinikovy valec napojeny na dve gumene hadicky s jednym vystupom hore s ciernou ciapockou mi chat povedal ze je A-C servisny ventil - meranie tlaku v klime a doplnenie chladiva.
+
+
+
+2. SUSPENSION
+Strut - a shock absorber mounted inside of a spring
+    - the classic = MacPherson struts — the shock absorber is a strut, with the spring around it, mounted through a top mount/bearing
+
+Oktavia:
+    - pozri /official_manuals/IMPORTANT_vseobecne_info_vsetky_oktavie
+    Front independent suspension (McPherson strut with wishbone arm)
+    Rear trailing arm torsion beam axle
 
