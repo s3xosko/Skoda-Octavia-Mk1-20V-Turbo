@@ -1,0 +1,19 @@
+CRANKSHAFT - klukovy hriadel
+A crankshaft converts the linear (up-and-down) motion of pistons into rotational motion, powering the vehicle's wheels. Located in the engine block and supported by bearings, it uses offset crank pins to turn explosive combustion forces into torque, with a flywheel smoothing out power delivery.
+
+CAMSHAFT - vackovy hriadel
+A camshaft controls the timing and operation of intake and exhaust valves, regulating the engine's "breathing". It consists of a rod with protruding lobes that rotate to push valves open, often working via rockers or lifters, while valve springs close them. Driven by the crankshaft.
+
+Kľukový hriadeľ je poháňaný piestami (hore/dole). Rozvodmi je spojený s vačkovým hriadeľom, ktorý otvára a zatvára ventily. Toto musí byť dobre zosynchronizované. Pozri images/camshaft_crankshaft_system (štvorvalec so 16 ventilmi).
+
+Béžová nádobka s ružovou kvapalinou - chladiaca kvapalina.
+Čierna nádobka so zeleným vrchnákom - kvapalina na posilovač riadenia. Mala by byť v pohode celý život auta, ak nevyteká.
+Čierny box s dvoma hadicami a jedným senzorom:
+    - súčasť EVAP systému, ventil odvetrania nádrže N80
+    - benzin sa v nadrzi odparuje => vznikaju vypary, tie idu do uhlikoveho filtra, N80 ich podla potreby pusti do sania, kde ich motor potom spali 
+    - 2 hadice = z nadrze a do sania 
+    - 1 senzor riadeny ECU 
+    - pri volnobehu casto pocut cvakanie a klikanie, to je OK 
+Vzadu vlavo senzor napojeny na hlinikove trubky = spinac klimatizacie. Sleduje tlak chladiva v klimatizacnom okruhu. 
+To uplne vpredu pod listou hlinikovy valec napojeny na dve gumene hadicky s jednym vystupom hore s ciernou ciapockou mi chat povedal ze je A-C servisny ventil - meranie tlaku v klime a doplnenie chladiva.
+

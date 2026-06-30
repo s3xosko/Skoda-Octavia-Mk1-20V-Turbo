@@ -1,0 +1,70 @@
+ECU - engine control unit
+
+SENSORS
+Position sensors:
+	Crankshaft position sensor - snimac pozicie klukoveho hriadela
+		- na klukovy hriadel ma byt pripevnene nejake ozubene koliecko, ktore sa toci rovnakou rychlostou ako on. Chyba mu jeden zubok. Na toto koliecko sa pozera CPS, ktory vysiela signaly. Ked sa zmeni frekvencia znamena to ze sa brzdi alebo pridava. Ked dojde kvazi dvojnasobne predlzenie v jednom momente (natiahne sa kvoli chybajucemu zubku), ECU ktora je napojena na tento senzor vie ze sa spravila jedna otacka. Podla rozostupov tychto bodov vie pocitat RPMs.
+		- najdes na crank pulley, timig gear alebo fly wheel.
+		- error code P0335:
+			-> no start or hard start, stalling afterwards
+			-> uneven acceleration
+			-> misfiring
+			-> rough idle
+			-> poor mileage
+
+	Camshaft position sensor - snimac polohy vackoveho hriadela
+		- dava ECU vacsi obraz o tom co sa deje, utvrdzuje spolucinnost so snimacom klukoveho hriadela 
+		- error code P0340:
+			-> very similar symptoms to crankshaftPS
+
+AGU ma 1 snimac klukoveho hriadela a 1 snimac vackoveho hriadela. Ma dva vackove hriadely (intake a exhaust), ktore su mechanicky prepojene cez timing chain (rozvody).
+
+	Throttle position sensor
+		- asi bude tam pri klapke jak aj lanko od pedala konci
+		
+
+Air flow sensors:
+	Mass air flow sensor (MAF)
+		- senses the total amount of air passing the sensor and allows the fuel injection system to adjust the fuel mixture to compensate for cold weather and/or high altitude conditions. The MAF also incorporates an internal intake air temperature sensor which measures the temperature of the intake air.
+		- zvycajne byva rovno alebo kratko za air filter housing (to kde je vzduchovy filter), zaroven pred throttle body
+	
+	Vane air flow meter (AFM)
+		- used in older vehicles instead of MAF 
+
+
+Pressure sensors:
+	Manifold absolute pressure sensor (MAP)
+		- also measures the amount of air, but directly in the intake manifold
+
+	Oil pressure sensor
+		- located somewhere on the engine block, often near the oil filter 
+		- when the oil pressure goes low, the warn light flashes
+		- failure has no effect on how the engine runs unless oil pressure is actually low
+
+	Fuel pressure sensor 
+		- asi prvy senzor co som nasiel v motore ked som sa pytal chata co to je (na fuel raile)
+		- ensures correct amount of fuel being injected into the engine
+		- error codes P0193, P0190:
+			-> hard starting
+			-> poor acceleration
+			-> poor mileage
+
+	Intake air temperature sensor:
+		- works together with MAF, to get more complete image of the incoming air
+		- is often integrated into the MAF or you can find it somewhere in the intake duct, usually near the throttle body
+		- error P0113
+
+	Coolant temperature sensor 
+		- niekde na chladiacom okruhu
+
+	Fuel temperature sensor 
+		- casto na palivovej pumpe
+
+	Oil temperature sensor 
+		- must come into direct contact with the oil 
+	
+	Oxygen (O2) sensor 
+		- measures the ration of air in the exhaust gases 
+		- can tell the ECU if the mixture of air/fuel is rich or lean 
+		- is more important on newer vehicles which depend more on this, also for racing engines (buzzer)
+	

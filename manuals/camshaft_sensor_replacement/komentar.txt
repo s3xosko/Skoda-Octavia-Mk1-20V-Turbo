@@ -1,0 +1,26 @@
+Figure 1
+First, remove the upper timing belt cover at the front of the engine. Simply release the two clips holding it in place. Ignore the fact that the wiring to the cam position sensor is already disconnected in this photo. Below I'll show you what it looks like and how to disconnect it.
+
+Figure 2
+This is the metal clip on the other side of the cover. You'll also need to move the two hoses that run across the face of the cover. You can simply slip them out of their supporting clips and pull the cover upward to remove it.
+
+Figure 3
+With the cover removed it's easy to see the sensor. Use your flat-blade screwdriver to pry the metal clip up and release the electrical connector.
+
+Figure 4
+Use a 10mm socket and ratchet to remove the two bolts holding the sensor to the cylinder head.
+
+Figure 5
+With the sensor removed, note the green-grey metal piece that remains attached to the cylinder head. Also note the gaps in the piece that alternate with portions of the cup-shaped "wheel" that remain, forming a set of "teeth". As this metal wheel spins along with the intake camshaft, the teeth pass through a gap in the functional part of the sensor. Depending on whether that gap is blocked by the metal teeth or not, the sensor alters the voltage signal that it sends to the engine computer, which interprets the voltage to determine the position of the camshaft.
+
+Figure 6
+This close-up of the inside of the sensor shows the gap through which the metal teeth pass to indicate the position of the camshaft.
+
+Figure 7
+Keep the face of the sensor parallel to the mating surface on the head as you reinstall it to keep the teeth from obstructing the installation.
+
+Figure 8
+Secure the sensor with the two 10mm bolts you removed earlier. Tighten them to 7 ft-lbs.
+
+Figure 9
+The trickiest part of this job is reinstalling the timing belt cover, particularly where it interlocks with the lower timing belt cover. Get the covers locked together correctly first and then you can snap the top back onto the top of the valve cover. Last, reconnect the wiring to the sensor and replace the vacuum and coolant lines that run across the upper timing belt cover.
